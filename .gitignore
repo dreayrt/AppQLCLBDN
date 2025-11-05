@@ -1,0 +1,21 @@
+# Visual Studio & C# ignore
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+*.pdb
+*.dbmdl
+*.jfm
+*.db
+*.vsidx
+*.exe
+*.dll
+*.config
+*.nupkg
+*.zip
+*.docx
+*.xlsx
+*.pdf
